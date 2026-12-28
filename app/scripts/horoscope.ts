@@ -12,7 +12,11 @@ const analyzeSentiment = (text: string) => {
   let healthScore = 0;
   let moneyScore = 0;
 
-  const words = text.toLowerCase().split(/\s+/);
+  try {
+    const words = text.toLowerCase().split(/\s+/);
+  } catch(error) {
+    console.log("Error here");
+  }
   words.forEach((word) => {
     if (loveKeywords.includes(word)) loveScore += 10;
     if (healthKeywords.includes(word)) healthScore += 10;
