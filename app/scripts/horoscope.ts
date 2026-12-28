@@ -60,6 +60,8 @@ export const fetchHoroscopeData = async () => {
         const result = await response.json();
         const sentimentScores = analyzeSentiment(result.data.horoscope);
 
+        console.log(result.data);
+
         return {
           sign,
           date: result.data.date,
