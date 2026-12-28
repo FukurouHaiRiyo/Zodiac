@@ -133,7 +133,7 @@ const LoveMoneyHealth = () => {
                     <h3 className="text-black sm:text-lg font-semibold capitalize mt-2 sm:mt-4">
                       {data.sign}
                     </h3>
-                    <p className="text-xs sm:text-sm text-gray-600">{data.date}</p>
+                    
 
                     <div className="mt-4 w-full space-y-2 sm:space-y-4">
                       <div className="flex items-center justify-between">
