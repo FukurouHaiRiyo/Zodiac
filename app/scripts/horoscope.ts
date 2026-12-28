@@ -14,14 +14,16 @@ const analyzeSentiment = (text: string) => {
 
   try {
     const words = text.toLowerCase().split(/\s+/);
-  } catch(error) {
-    console.log("Error here");
-  }
+  
   words.forEach((word) => {
     if (loveKeywords.includes(word)) loveScore += 10;
     if (healthKeywords.includes(word)) healthScore += 10;
     if (moneyKeywords.includes(word)) moneyScore += 10;
   });
+
+    } catch(error) {
+    console.log("Error here");
+  }
 
   return {
     love: Math.min(loveScore, 100),
