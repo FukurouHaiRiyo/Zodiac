@@ -64,7 +64,8 @@ export const fetchHoroscopeData = async () => {
         );
 
         const result = await response.json();
-        const sentimentScores = analyzeSentiment(result.data);
+        const rawText = result.horoscope || (result.data && result.data.horoscope) || "No content available";
+        const sentimentScores = analyzeSentiment(rawText);
 
         console.log(result.data);
 
