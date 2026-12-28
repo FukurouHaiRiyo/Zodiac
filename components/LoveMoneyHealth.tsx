@@ -4,8 +4,6 @@ import { fetchHoroscopeData } from '@/app/scripts/horoscope';
 
 type HoroscopeData = {
   sign: string;
-  date: string;
-  horoscope: string;
   love: number;
   health: number;
   money: number;
