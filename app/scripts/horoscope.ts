@@ -71,8 +71,8 @@ export const fetchHoroscopeData = async () => {
 
         return {
           sign,
-          date: result.data.date,
-          horoscope: result.data.horoscope,
+          date: result.horoscope || (result.data && result.data.horoscope) || "No content available",
+          horoscope: result.horoscope || (result.data && result.data.horoscope) || "No content available",
           love: sentimentScores.love,
           health: sentimentScores.health,
           money: sentimentScores.money,
