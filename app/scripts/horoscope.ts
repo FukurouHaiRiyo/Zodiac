@@ -47,7 +47,7 @@ export const fetchHoroscopeData = async () => {
     const data = await Promise.all(
       zodiacSigns.map(async (sign) => {
         const response = await fetch(
-          `https://${XRapidApiHost}/get-horoscope/daily?sign=${sign}&day=today`,
+          `https://${XRapidApiHost}/horoscope?day=today&sunsign=${sign.toLowerCase()}`,
           {
             method: 'GET',
             headers: {
