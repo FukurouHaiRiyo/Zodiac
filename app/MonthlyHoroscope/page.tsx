@@ -60,7 +60,7 @@ const DailyHoroscopePage: React.FC = () => {
                 path: `/api/Detailed-Horoscope/monthly/?zodiacSign=${sign.toLowerCase()}`,
                 headers: {
                   'x-rapidapi-key': XRapidApiKey1,
-                  'x-rapidapi-host': XRapidApiHost,
+                  'x-rapidapi-host': XRapidApiHost1,
                   'Content-Type': 'application/json'
                 },
               }
