@@ -55,8 +55,11 @@ const DailyHoroscopePage: React.FC = () => {
               `https://${XRapidApiHost}/sign?s=${sign.toLowerCase()}`,
               {
                 method: 'GET',
+                hostname: 'best-daily-astrology-and-horoscope-api.p.rapidapi.com',
+                port: null,
+                path: `/api/Detailed-Horoscope/monthly/?zodiacSign=${sign.toLowerCase()}`,
                 headers: {
-                  'x-rapidapi-key': XRapidApiKey,
+                  'x-rapidapi-key': XRapidApiKey1,
                   'x-rapidapi-host': XRapidApiHost,
                   'Content-Type': 'application/json'
                 },
