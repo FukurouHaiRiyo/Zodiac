@@ -3,7 +3,7 @@
 import Header from '@/components/Header';
 import React, { useState, useEffect } from 'react';
 import translateTextMyMemory from '@/app/scripts/translateMyMemory';
-import { XRapidApiKey, XRapidApiHost } from '@/app/env';
+import { XRapidApiKey, XRapidApiHost, XRapidApiKey1, XRapidApiHost1 } from '@/app/env';
 
 interface SignProfileData {
   sign: string;
