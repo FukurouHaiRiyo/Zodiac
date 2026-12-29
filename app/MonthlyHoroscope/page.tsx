@@ -52,7 +52,7 @@ const DailyHoroscopePage: React.FC = () => {
         for (const sign of zodiacSigns) {
           try {
             const response = await fetch(
-              `https://${XRapidApiHost}/horoscope?day=month&sunsign=${sign.toLowerCase()}`,
+              `https://${XRapidApiHost}/sign?s=${sign}`,
               {
                 method: 'GET',
                 headers: {
